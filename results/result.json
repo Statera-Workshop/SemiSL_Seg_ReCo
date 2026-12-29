@@ -1,0 +1,17 @@
+{
+ "name": "semib_reco",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the supervised-only reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.2901,
+ "chance": 0.3144,
+ "first10_loss": 5.32637,
+ "last10_loss": 3.92448,
+ "gpu_h": 0.038,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 16:08",
+ "notes": "ReCo (Liu et al. 2022): mean teacher (0.99) pseudo labels (>= 0.95) on strong-augmented unlabelled frames + regional contrast on the 64-d projection: per present class 64 sampled hard pixels (low confidence), positive = class mean key, 256 negative keys sampled from other classes, temperature 0.5; 502 labelled / 4525 unlabelled frames; 4000 steps; seed 777"
+}
